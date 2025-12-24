@@ -1,0 +1,30 @@
+.custom-navbar {
+    background-color: #f8f9fa; /* Light background for the navbar */
+    box-shadow: 0 2px 4px rgba(0,0,0,.05);
+}
+
+.navbar-brand-custom {
+    font-weight: bold;
+    color: #007bff !important; /* Primary color for brand */
+    font-size: 1.5rem;
+}
+
+.custom-navbar .nav-link {
+    color: #343a40 !important; /* Darker text for links */
+    margin-right: 15px;
+    transition: color 0.2s ease-in-out;
+}
+
+.custom-navbar .nav-link:hover {
+    color: #007bff !important; /* Primary color on hover */
+}
+
+.custom-navbar .btn-primary {
+    background-color: #007bff;
+    border-color: #007bff;
+}
+
+.custom-navbar .btn-primary:hover {
+    background-color: #0056b3;
+    border-color: #0056b3;
+}

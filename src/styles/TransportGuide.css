@@ -1,0 +1,72 @@
+.transport-guide-section {
+    background-color: #ffffff; /* White background for this section */
+    padding: 50px 0;
+}
+
+.transport-guide-section h2 {
+    color: #343a40; /* Darker text for heading */
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+.transport-guide-section .lead {
+    color: #6c757d;
+    margin-bottom: 40px;
+}
+
+.transport-card {
+    border: 1px solid #e9ecef;
+    border-radius: 0.75rem;
+    overflow: hidden;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+    transition: transform 0.2s ease-in-out;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.transport-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.transport-card .transport-icon {
+    font-size: 3rem;
+    padding-top: 1.5rem;
+    color: #007bff; /* Primary color for icons */
+}
+
+.transport-card .card-body {
+    padding: 1.5rem;
+    flex-grow: 1;
+}
+
+.transport-card .card-title {
+    font-size: 1.4rem;
+    font-weight: bold;
+    color: #343a40;
+    margin-bottom: 0.75rem;
+}
+
+.transport-card .card-text {
+    color: #6c757d;
+    font-size: 1rem;
+}
+
+.transport-tips-list {
+    text-align: left;
+    max-width: 700px;
+    margin: 0 auto;
+    padding-left: 20px; /* Indent list items */
+}
+
+.transport-tips-list li {
+    background-color: #e9f7fe; /* Light blue background for tips */
+    border-left: 4px solid #007bff;
+    padding: 10px 15px;
+    margin-bottom: 10px;
+    color: #343a40;
+    font-size: 0.95rem;
+    border-radius: 4px;
+}

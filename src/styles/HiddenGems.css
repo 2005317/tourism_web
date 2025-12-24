@@ -1,0 +1,68 @@
+.hidden-gems-section {
+    background-color: #f8f9fa; /* Light background for the section */
+    padding: 50px 0;
+}
+
+.hidden-gems-section h2 {
+    color: #343a40; /* Darker text for heading */
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+.hidden-gems-section .lead {
+    color: #6c757d;
+    margin-bottom: 40px;
+}
+
+.gem-card {
+    border: none;
+    border-radius: 0.75rem;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s ease-in-out;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.gem-card:hover {
+    transform: translateY(-5px);
+}
+
+.gem-card img {
+    height: 180px;
+    object-fit: cover;
+    width: 100%;
+}
+
+.gem-card .card-body {
+    padding: 1.25rem;
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.gem-card .card-title {
+    font-size: 1.25rem;
+    font-weight: bold;
+    color: #343a40;
+    margin-bottom: 0.5rem;
+}
+
+.gem-card .card-text {
+    color: #6c757d;
+    font-size: 0.9rem;
+    margin-bottom: 1rem;
+}
+
+.gem-card .btn-outline-success {
+    color: #28a745;
+    border-color: #28a745;
+    margin-top: auto;
+}
+
+.gem-card .btn-outline-success:hover {
+    background-color: #28a745;
+    color: white;
+}

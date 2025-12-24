@@ -1,0 +1,96 @@
+.food-discovery-section {
+    background-color: #f8f9fa; /* Light background for the section */
+    padding: 50px 0;
+}
+
+.food-discovery-section h2 {
+    color: #343a40; /* Darker text for heading */
+    margin-bottom: 30px;
+    font-weight: bold;
+}
+
+.food-discovery-section .form-control,
+.food-discovery-section .form-select {
+    border-radius: 0.5rem;
+    border: 1px solid #ced4da;
+    max-width: 200px; /* Limit width of form elements */
+}
+
+.food-discovery-section .form-check {
+    display: flex;
+    align-items: center;
+    margin-right: 1rem;
+}
+
+.food-discovery-section .form-check-input {
+    margin-right: 0.5rem;
+}
+
+.food-card {
+    border: none;
+    border-radius: 0.75rem;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s ease-in-out;
+    height: 100%; /* Ensure cards are same height */
+    display: flex;
+    flex-direction: column;
+}
+
+.food-card:hover {
+    transform: translateY(-5px);
+}
+
+.food-card img {
+    height: 180px;
+    object-fit: cover;
+    width: 100%;
+}
+
+.food-card .card-body {
+    padding: 1.25rem;
+    flex-grow: 1; /* Allow body to grow */
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.food-card .card-title {
+    font-size: 1.25rem;
+    font-weight: bold;
+    color: #343a40;
+    margin-bottom: 0.5rem;
+}
+
+.food-card .card-text {
+    color: #6c757d;
+    font-size: 0.9rem;
+    margin-bottom: 1rem;
+}
+
+.food-card .badge {
+    font-size: 0.75rem;
+    padding: 0.4em 0.6em;
+}
+
+.food-card .btn-outline-info {
+    color: #17a2b8;
+    border-color: #17a2b8;
+    margin-top: auto; /* Push button to bottom */
+}
+
+.food-card .btn-outline-info:hover {
+    background-color: #17a2b8;
+    color: white;
+}
+
+@media (max-width: 768px) {
+    .food-discovery-section .form-control,
+    .food-discovery-section .form-select {
+        max-width: 100%;
+        margin-bottom: 0.5rem;
+    }
+    .food-discovery-section .form-check {
+        margin-bottom: 0.5rem;
+    }
+}

@@ -1,0 +1,77 @@
+.save-personalize-section {
+    background-color: #e9f7fe; /* Light blue background for this section */
+    padding: 50px 0;
+}
+
+.save-personalize-section h2 {
+    color: #343a40; /* Darker text for heading */
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+.save-personalize-section .lead {
+    color: #6c757d;
+    margin-bottom: 40px;
+}
+
+.personalize-card {
+    border: none;
+    border-radius: 0.75rem;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s ease-in-out;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.personalize-card:hover {
+    transform: translateY(-5px);
+}
+
+.personalize-card .card-body {
+    padding: 1.5rem;
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.personalize-card .personalize-icon {
+    font-size: 3rem;
+    color: #007bff; /* Primary color for icons */
+}
+
+.personalize-card .card-title {
+    font-size: 1.4rem;
+    font-weight: bold;
+    color: #343a40;
+    margin-bottom: 0.75rem;
+}
+
+.personalize-card .card-text {
+    color: #6c757d;
+    font-size: 0.9rem;
+    margin-bottom: 1rem;
+}
+
+.save-personalize-section .btn-outline-primary {
+    color: #007bff;
+    border-color: #007bff;
+    margin-top: auto;
+}
+
+.save-personalize-section .btn-outline-primary:hover {
+    background-color: #007bff;
+    color: white;
+}
+
+.save-personalize-section .btn-success {
+    background-color: #28a745;
+    border-color: #28a745;
+}
+
+.save-personalize-section .btn-success:hover {
+    background-color: #218838;
+    border-color: #1e7e34;
+}

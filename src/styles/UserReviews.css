@@ -1,0 +1,80 @@
+.user-reviews-section {
+    background-color: #ffffff; /* White background for this section */
+    padding: 50px 0;
+}
+
+.user-reviews-section h2 {
+    color: #343a40; /* Darker text for heading */
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+.user-reviews-section .lead {
+    color: #6c757d;
+    margin-bottom: 40px;
+}
+
+.review-card {
+    border: 1px solid #e9ecef;
+    border-radius: 0.75rem;
+    overflow: hidden;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+    transition: transform 0.2s ease-in-out;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.review-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.review-card .card-body {
+    padding: 1.5rem;
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.review-card blockquote {
+    margin-bottom: 1rem;
+    font-style: italic;
+    color: #495057;
+}
+
+.review-card .blockquote-footer {
+    font-size: 0.85rem;
+    color: #6c757d;
+}
+
+.review-card .blockquote-footer cite {
+    font-style: normal;
+}
+
+.review-card .btn-outline-primary,
+.review-card .btn-outline-secondary {
+    font-size: 0.8rem;
+    padding: 0.3rem 0.6rem;
+}
+
+.review-card .btn-outline-primary {
+    color: #007bff;
+    border-color: #007bff;
+}
+
+.review-card .btn-outline-primary:hover {
+    background-color: #007bff;
+    color: white;
+}
+
+.review-card .btn-outline-secondary {
+    color: #6c757d;
+    border-color: #6c757d;
+}
+
+.review-card .btn-outline-secondary:hover {
+    background-color: #6c757d;
+    color: white;
+}

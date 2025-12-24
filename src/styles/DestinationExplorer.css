@@ -1,0 +1,60 @@
+.destination-explorer-section {
+    background-color: #f8f9fa; /* Light background for the section */
+    padding: 50px 0;
+}
+
+.destination-explorer-section h2 {
+    color: #343a40; /* Darker text for heading */
+    margin-bottom: 30px;
+    font-weight: bold;
+}
+
+.search-input {
+    border-radius: 0.5rem;
+    padding: 0.75rem 1rem;
+    border: 1px solid #ced4da;
+}
+
+.destination-card {
+    border: none;
+    border-radius: 0.75rem;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s ease-in-out;
+}
+
+.destination-card:hover {
+    transform: translateY(-5px);
+}
+
+.destination-card img {
+    height: 180px;
+    object-fit: cover;
+    width: 100%;
+}
+
+.destination-card .card-body {
+    padding: 1.25rem;
+}
+
+.destination-card .card-title {
+    font-size: 1.25rem;
+    font-weight: bold;
+    color: #343a40;
+}
+
+.destination-card .card-text {
+    color: #6c757d;
+    font-size: 0.9rem;
+    margin-bottom: 1rem;
+}
+
+.destination-card .btn-outline-primary {
+    color: #007bff;
+    border-color: #007bff;
+}
+
+.destination-card .btn-outline-primary:hover {
+    background-color: #007bff;
+    color: white;
+}
